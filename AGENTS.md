@@ -21,8 +21,8 @@ This document defines operational guidelines and verification invariants for AI 
 ## Verification Command Registry
 
 ```bash
-# Deterministic SDLC quality gates (branch, path/artifact leaks, gitleaks, semgrep)
-~/.config/agent-harness/core/scripts/verify-gates.sh "$(pwd)"
+# Optional maintainer SDLC quality gates (if qozara/agent-harness is installed)
+# ~/.config/agent-harness/core/scripts/verify-gates.sh "$(pwd)"
 ```
 
 ---
