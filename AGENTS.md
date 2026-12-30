@@ -33,3 +33,10 @@ This document defines operational guidelines and verification invariants for AI 
 | :--- | :--- |
 | Main Landing Page | `index.html` |
 | Custom Domain CNAME | `CNAME` |
+
+---
+
+## Infrastructure & DNS (`qozara/infra`)
+
+- This static GitHub Pages site's DNS records (`quozen.qozara.org`) are managed declaratively in `qozara/infra/stacks/quozen/`.
+- **Zero ClickOps:** Do not manually edit Cloudflare DNS records—open a PR in `qozara/infra/stacks/quozen/` for any domain or DNS change.
